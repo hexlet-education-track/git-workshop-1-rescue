@@ -1,0 +1,10 @@
+// Корзина пекарни
+
+function calcTotal(qty, price) {
+  const total = qty * price;
+  return total;
+}
+
+document.getElementById('order').addEventListener('click', function () {
+  console.log('Итого:', calcTotal(3, 45));
+});
