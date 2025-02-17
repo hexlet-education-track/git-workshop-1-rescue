@@ -19,3 +19,9 @@ body {
   list-style: none;
   padding-left: 0;
 }
+
+.site-footer {
+  padding: 16px 24px;
+  background: #f3e6d0;
+  font-size: 0.9rem;
+}
