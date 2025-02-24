@@ -25,3 +25,7 @@ body {
   background: #f3e6d0;
   font-size: 0.9rem;
 }
+
+.hero {
+  padding: 40px 24px;
+}
