@@ -29,3 +29,7 @@ body {
 .hero {
   padding: 40px 24px;
 }
+
+.contacts p {
+  margin: 4px 0;
+}
