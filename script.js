@@ -8,3 +8,7 @@ function calcTotal(qty, price) {
 document.getElementById('order').addEventListener('click', function () {
   console.log('Итого:', calcTotal(3, 45));
 });
+
+function formatPrice(value) {
+  return value + ' ₽';
+}
