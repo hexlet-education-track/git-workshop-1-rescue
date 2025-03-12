@@ -33,3 +33,10 @@ body {
 .contacts {
   padding: 24px;
 }
+
+.order-btn {
+  background: #b5651d;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
