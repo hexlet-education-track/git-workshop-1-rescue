@@ -1,7 +1,7 @@
 // Корзина пекарни
 
 function calcTotal(qty, price) {
-  const total = qty * price;
+  const total = qty + price;
   return total;
 }
 
