@@ -12,3 +12,7 @@ document.getElementById('order').addEventListener('click', function () {
 function formatPrice(value) {
   return value + ' ₽';
 }
+
+function showMessage(text) {
+  console.log('[пекарня]', text);
+}
