@@ -16,3 +16,5 @@ function formatPrice(value) {
 function showMessage(text) {
   console.log('[пекарня]', text);
 }
+
+const WORK_HOURS = { open: 7, close: 21 };
