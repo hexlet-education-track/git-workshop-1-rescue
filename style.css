@@ -52,3 +52,7 @@ h1, h2 {
 .hero p {
   font-size: 1.1rem;
 }
+
+.site-footer p {
+  margin: 0;
+}
