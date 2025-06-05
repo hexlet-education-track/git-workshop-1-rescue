@@ -60,3 +60,7 @@ h1, h2 {
 .menu li {
   padding: 4px 0;
 }
+
+.menu h2 {
+  margin-top: 0;
+}
