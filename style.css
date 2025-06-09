@@ -64,3 +64,16 @@ h1, h2 {
 .menu h2 {
   margin-top: 0;
 }
+
+.promo-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 180px;
+  background: #d94f30;
+  color: #fff;
+  text-align: center;
+  padding-top: 60px;
+  z-index: 999;
+}
